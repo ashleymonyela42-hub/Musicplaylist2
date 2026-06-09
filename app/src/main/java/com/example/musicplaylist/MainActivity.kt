@@ -34,6 +34,8 @@ class MainActivity : ComponentActivity() {
                     }
                     Button(
                         onClick = {
+                            val intent = Intent(this@MainActivity, DetailedView::class.java)
+                            startActivity(intent)
                         }
                     ) {
                         Text("Detailed view")
