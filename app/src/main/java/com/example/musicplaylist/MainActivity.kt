@@ -40,6 +40,7 @@ class MainActivity : ComponentActivity() {
                     }
                     Button(
                         onClick = {
+                            finishAffinity()
                         }
                     ) {
                         Text("Exit")
